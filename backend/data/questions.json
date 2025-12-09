@@ -1,0 +1,29 @@
+{
+  "exam_id": "midterm_2024",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the capital of France?",
+      "options": [
+        "London",
+        "Berlin",
+        "Paris",
+        "Madrid"
+      ],
+      "correct_answer": "Paris",
+      "points": 5
+    },
+    {
+      "id": 2,
+      "question": "Which programming language is known for its use in data science?",
+      "options": [
+        "Java",
+        "Python",
+        "C++",
+        "JavaScript"
+      ],
+      "correct_answer": "Python",
+      "points": 5
+    }
+  ]
+}

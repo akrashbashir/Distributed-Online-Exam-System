@@ -1,0 +1,650 @@
+[
+  {
+    "student_id": "STU2024001",
+    "total_score": 20,
+    "max_score": 100,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Faster execution time for large problems",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "FTP",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 3,
+        "student_answer": "Memory Parallel Interface",
+        "correct_answer": "Message Passing Interface",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "Django",
+        "correct_answer": "Apache Spark",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To balance memory allocation",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "PostgreSQL",
+        "correct_answer": "MongoDB",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Adding more servers to handle increased load",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Dijkstra's Algorithm",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Memory management in distributed systems",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Concurrency",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 13:15:03",
+    "grading_time": 0.038,
+    "questions_graded": 10
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 30,
+    "max_score": 90,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Faster execution time for large problems",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "FTP",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "React.js",
+        "correct_answer": "Apache Spark",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To balance memory allocation",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "MongoDB",
+        "correct_answer": "MongoDB",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Optimizing existing code for better performance",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Bubble Sort",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Parallel processing of large datasets",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Concurrency",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 13:29:39",
+    "grading_time": 0.034,
+    "questions_graded": 9
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 20,
+    "max_score": 100,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Lower power consumption",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "MPI (Message Passing Interface)",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 3,
+        "student_answer": "Multi-Protocol Interface",
+        "correct_answer": "Message Passing Interface",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "React.js",
+        "correct_answer": "Apache Spark",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To equalize storage usage",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "MongoDB",
+        "correct_answer": "MongoDB",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Adding more RAM to existing servers",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Dijkstra's Algorithm",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Memory management in distributed systems",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Resource sharing",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 13:33:29",
+    "grading_time": 0.034,
+    "questions_graded": 10
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 70,
+    "max_score": 100,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Faster execution time for large problems",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "MPI (Message Passing Interface)",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 3,
+        "student_answer": "Message Passing Interface",
+        "correct_answer": "Message Passing Interface",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "Apache Spark",
+        "correct_answer": "Apache Spark",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To balance memory allocation",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "MongoDB",
+        "correct_answer": "MongoDB",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Adding more servers to handle increased load",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Bubble Sort",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Parallel processing of large datasets",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Resource sharing",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 13:43:21",
+    "grading_time": 0.034,
+    "questions_graded": 10
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 0,
+    "max_score": 10,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Simpler programming model",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 1,
+    "timestamp": "2025-12-08 18:03:20",
+    "grading_time": 0.014,
+    "questions_graded": 1
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 50,
+    "max_score": 100,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Faster execution time for large problems",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "FTP",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 3,
+        "student_answer": "Memory Parallel Interface",
+        "correct_answer": "Message Passing Interface",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "React.js",
+        "correct_answer": "Apache Spark",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To distribute network traffic across multiple servers",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "MongoDB",
+        "correct_answer": "MongoDB",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Adding more servers to handle increased load",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Bubble Sort",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Parallel processing of large datasets",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Resource sharing",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 18:04:06",
+    "grading_time": 0.034,
+    "questions_graded": 10
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 10,
+    "max_score": 100,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Simpler programming model",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "MPI (Message Passing Interface)",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 3,
+        "student_answer": "Memory Parallel Interface",
+        "correct_answer": "Message Passing Interface",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "Django",
+        "correct_answer": "Apache Spark",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To balance memory allocation",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "PostgreSQL",
+        "correct_answer": "MongoDB",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Adding more RAM to existing servers",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Dijkstra's Algorithm",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Memory management in distributed systems",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Concurrency",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 18:13:09",
+    "grading_time": 0.035,
+    "questions_graded": 10
+  },
+  {
+    "student_id": "STU2024001",
+    "total_score": 50,
+    "max_score": 100,
+    "detailed_results": [
+      {
+        "question_id": 1,
+        "student_answer": "Faster execution time for large problems",
+        "correct_answer": "Faster execution time for large problems",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 2,
+        "student_answer": "MPI (Message Passing Interface)",
+        "correct_answer": "MPI (Message Passing Interface)",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 3,
+        "student_answer": "Memory Parallel Interface",
+        "correct_answer": "Message Passing Interface",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 4,
+        "student_answer": "React.js",
+        "correct_answer": "Apache Spark",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 5,
+        "student_answer": "To balance memory allocation",
+        "correct_answer": "To distribute network traffic across multiple servers",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 6,
+        "student_answer": "MongoDB",
+        "correct_answer": "MongoDB",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 7,
+        "student_answer": "Adding more servers to handle increased load",
+        "correct_answer": "Adding more servers to handle increased load",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 8,
+        "student_answer": "Bubble Sort",
+        "correct_answer": "Raft",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      },
+      {
+        "question_id": 9,
+        "student_answer": "Parallel processing of large datasets",
+        "correct_answer": "Parallel processing of large datasets",
+        "is_correct": true,
+        "score": 10,
+        "max_points": 10
+      },
+      {
+        "question_id": 10,
+        "student_answer": "Resource sharing",
+        "correct_answer": "Single point of failure",
+        "is_correct": false,
+        "score": 0,
+        "max_points": 10
+      }
+    ],
+    "grading_nodes_used": 4,
+    "timestamp": "2025-12-08 18:39:22",
+    "grading_time": 0.039,
+    "questions_graded": 10
+  }
+]

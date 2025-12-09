@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributed Exam System | P&DC Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <h1>Online Distributed Exam System</h1>
+            </div>
+            <div class="header-actions">
+                <span class="badge online">
+                    <i class="fas fa-circle"></i> Online
+                </span>
+                <button class="btn-icon" onclick="refreshSystem()" title="Refresh">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Card Container -->
+    <main class="main-card">
+        <!-- Top Bar with Student Info -->
+        <div class="top-bar">
+            <div class="student-info">
+                <i class="fas fa-user-graduate"></i>
+                <div>
+                    <h3>Student Portal</h3>
+                    <div class="input-group">
+                        <input type="text" id="studentId" placeholder="Enter Student ID" value="STU2024001">
+                        <button class="btn-small" onclick="loadExam()">
+                            <i class="fas fa-play"></i> Start Exam
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="system-info">
+                <div class="info-item">
+                    <span class="label">Status:</span>
+                    <span class="value active">Ready</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Nodes:</span>
+                    <span class="value" id="nodeCount">4</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="content-grid">
+            <!-- Left Column: Exam & Controls -->
+            <div class="left-column">
+                <!-- Question Card -->
+                <div class="card question-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-question-circle"></i> Exam Questions</h3>
+                        <div class="card-actions">
+                            <span id="progress">Question 1/10</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progressFill" class="progress-fill"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="question-content" id="questionContent">
+                        <div class="empty-state">
+                            <i class="fas fa-book-open"></i>
+                            <h4>Exam Not Started</h4>
+                            <p>Click "Start Exam" to begin</p>
+                        </div>
+                    </div>
+                    
+                    <div class="controls">
+                        <div class="nav-buttons">
+                            <button class="btn-outline" onclick="prevQuestion()" id="prevBtn" disabled>
+                                <i class="fas fa-arrow-left"></i> Previous
+                            </button>
+                            <button class="btn-outline" onclick="nextQuestion()" id="nextBtn">
+                                Next <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                        <button class="btn-primary" id="submitBtn" onclick="submitExam()" disabled>
+                            <i class="fas fa-paper-plane"></i> Submit Exam
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Nodes Card -->
+                <div class="card nodes-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-server"></i> Grading Nodes</h3>
+                        <span class="badge" id="activeNodes">4 Active</span>
+                    </div>
+                    <div class="nodes-grid" id="nodesGrid">
+                        <!-- Nodes will be dynamically added -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Analytics & Results -->
+            <div class="right-column">
+                <!-- Results Card -->
+                <div class="card results-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-line"></i> Results</h3>
+                        <button class="btn-small" onclick="testPerformance()">
+                            <i class="fas fa-bolt"></i> Test Performance
+                        </button>
+                    </div>
+                    <div class="results-content" id="resultsContent">
+                        <div class="empty-state">
+                            <i class="fas fa-clipboard-check"></i>
+                            <h4>No Results Yet</h4>
+                            <p>Submit exam to see results</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Card -->
+                <div class="card analytics-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-bar"></i> Performance Analytics</h3>
+                    </div>
+                    <div class="analytics-content">
+                        <div class="chart-container">
+                            <canvas id="performanceChart"></canvas>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <span class="stat-value" id="avgGradingTime">0.0s</span>
+                                    <span class="stat-label">Avg. Grading Time</span>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <span class="stat-value" id="throughput">0</span>
+                                    <span class="stat-label">Throughput (q/s)</span>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <span class="stat-value" id="speedup">1.0x</span>
+                                    <span class="stat-label">Speedup</span>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <span class="stat-value" id="totalSubmissions">0</span>
+                                    <span class="stat-label">Submissions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4><i class="fas fa-graduation-cap"></i> Project Info</h4>
+                <p>Parallel & Distributed Computing</p>
+                <p class="small">7th Semester Project</p>
+            </div>
+            <div class="footer-section">
+                <h4><i class="fas fa-bolt"></i> System Architecture</h4>
+                <p>Parallel Grading with Multiple Nodes</p>
+                <p class="small">Flask Backend + JavaScript Frontend</p>
+            </div>
+            <div class="footer-section">
+                <h4><i class="fas fa-code"></i> Technology Stack</h4>
+                <p>Python • Flask • JavaScript • HTML/CSS</p>
+                <p class="small">Chart.js • Font Awesome</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Distributed Exam System | Demonstrating Distributed and Parallel Processing</p>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loader">
+            <div class="spinner"></div>
+            <p id="loadingMessage">Processing...</p>
+        </div>
+    </div>
+
+    <!-- Notification Container -->
+    <div id="notificationContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+{
+    "exam_id": "padc_midterm_2024",
+    "exam_name": "Parallel & Distributed Computing - Midterm Exam",
+    "duration_minutes": 60,
+    "total_questions": 10,
+    "questions": [
+        {
+            "id": 1,
+            "question": "What is the main advantage of parallel processing over sequential processing?",
+            "options": ["Lower power consumption", "Faster execution time for large problems", "Simpler programming model", "Less memory usage"],
+            "correct_answer": "Faster execution time for large problems",
+            "points": 10
+        },
+        {
+            "id": 2,
+            "question": "Which protocol is specifically designed for message passing in distributed systems?",
+            "options": ["HTTP", "MPI (Message Passing Interface)", "FTP", "SMTP"],
+            "correct_answer": "MPI (Message Passing Interface)",
+            "points": 10
+        },
+        {
+            "id": 3,
+            "question": "What does MPI stand for in distributed computing?",
+            "options": ["Multi-Processing Interface", "Message Passing Interface", "Memory Parallel Interface", "Multi-Protocol Interface"],
+            "correct_answer": "Message Passing Interface",
+            "points": 10
+        },
+        {
+            "id": 4,
+            "question": "Which framework is primarily used for distributed data processing and analytics?",
+            "options": ["Apache Spark", "React.js", "Django", "Node.js"],
+            "correct_answer": "Apache Spark",
+            "points": 10
+        },
+        {
+            "id": 5,
+            "question": "In distributed systems, what is the primary purpose of load balancing?",
+            "options": ["To reduce CPU temperature", "To distribute network traffic across multiple servers", "To balance memory allocation", "To equalize storage usage"],
+            "correct_answer": "To distribute network traffic across multiple servers",
+            "points": 10
+        },
+        {
+            "id": 6,
+            "question": "Which NoSQL database is document-oriented and commonly used in distributed applications?",
+            "options": ["MySQL", "MongoDB", "PostgreSQL", "SQLite"],
+            "correct_answer": "MongoDB",
+            "points": 10
+        },
+        {
+            "id": 7,
+            "question": "What is horizontal scaling in distributed systems?",
+            "options": ["Adding more CPUs to a single machine", "Adding more RAM to existing servers", "Adding more servers to handle increased load", "Optimizing existing code for better performance"],
+            "correct_answer": "Adding more servers to handle increased load",
+            "points": 10
+        },
+        {
+            "id": 8,
+            "question": "Which consensus algorithm is commonly used in distributed systems for leader election?",
+            "options": ["Raft", "Bubble Sort", "Dijkstra's Algorithm", "Quick Sort"],
+            "correct_answer": "Raft",
+            "points": 10
+        },
+        {
+            "id": 9,
+            "question": "What is the primary use case of MapReduce in distributed computing?",
+            "options": ["Real-time streaming data processing", "Parallel processing of large datasets", "Memory management in distributed systems", "Network security and encryption"],
+            "correct_answer": "Parallel processing of large datasets",
+            "points": 10
+        },
+        {
+            "id": 10,
+            "question": "Which of the following is NOT a characteristic of well-designed distributed systems?",
+            "options": ["Single point of failure", "Resource sharing", "Concurrency", "Scalability"],
+            "correct_answer": "Single point of failure",
+            "points": 10
+        }
+    ]
+}
